@@ -1,0 +1,22 @@
+# ── Archivos de credenciales y tokens ──────────────────────────────
+# MUY IMPORTANTE: estos archivos contienen tus tokens personales
+# y NO deben subirse nunca a GitHub
+.cache-spotify
+.cache-*
+*.env
+.env
+
+# ── Archivos generados por el script ───────────────────────────────
+# Los informes los genera el script en tu ordenador, no hace falta
+# subirlos (pueden contener nombres de tus canciones y playlists)
+informe_*.txt
+
+# ── Archivos de Python que se generan solos ─────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Archivos de sistemas operativos ────────────────────────────────
+.DS_Store        # macOS
+Thumbs.db        # Windows
