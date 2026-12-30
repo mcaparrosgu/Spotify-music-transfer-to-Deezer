@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Credenciales y tokens de Spotify
+.cache-spotify
+.cache-*
+*.env
+
+# Informes que genera el script
+informe_*.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
